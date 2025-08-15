@@ -1,0 +1,9 @@
+web\controller\HomeController.class
+web\service\UserService.class
+web\dao\UserRepository.class
+web\config\AppConfig.class
+web\AppInitializer.class
+web\config\WebConfig.class
+web\controller\UserController.class
+web\service\UserServiceImpl.class
+web\model\User.class
