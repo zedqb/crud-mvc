@@ -35,13 +35,13 @@ public class UserController {
     }
 
     @GetMapping("/edit/{id}")
-    public String edit(@PathVariable Long id, Model model) {
+    public String edit(@PathVariable("id") Long id, Model model) {
         service.findById(id).ifPresent(user -> model.addAttribute("user", user));
         return "user-form";
     }
 
     @GetMapping("/delete/{id}")
-    public String delete(@PathVariable Long id) {
+    public String delete(@PathVariable("id") Long id) {
         service.deleteById(id);
         return "redirect:/users";
     }

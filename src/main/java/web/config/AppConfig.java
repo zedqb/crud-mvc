@@ -11,14 +11,13 @@ import org.springframework.orm.jpa.JpaTransactionManager;
 import org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean;
 import org.springframework.orm.jpa.vendor.HibernateJpaVendorAdapter;
 import org.springframework.transaction.annotation.EnableTransactionManagement;
-
 import javax.sql.DataSource;
 import java.util.Properties;
 
 @Configuration
 @PropertySource("classpath:MVC.properties")
 @EnableTransactionManagement
-@EnableJpaRepositories(basePackages = "web.dao") // твой пакет с репозиториями
+@EnableJpaRepositories(basePackages = "web.dao")
 public class AppConfig {
 
     @Autowired
@@ -45,7 +44,6 @@ public class AppConfig {
         props.put("hibernate.show_sql", env.getRequiredProperty("spring.jpa.show-sql"));
         props.put("hibernate.hbm2ddl.auto", env.getRequiredProperty("spring.jpa.hibernate.ddl-auto"));
         props.put("hibernate.dialect", env.getRequiredProperty("spring.jpa.properties.hibernate.dialect"));
-
         em.setJpaProperties(props);
         return em;
     }

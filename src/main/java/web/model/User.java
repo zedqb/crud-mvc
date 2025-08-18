@@ -1,8 +1,7 @@
 package web.model;
 
 import lombok.*;
-
-import javax.persistence.*;
+import jakarta.persistence.*;
 
 @Getter
 @Setter
@@ -16,12 +15,9 @@ public class User {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-
     private String name;
 
-
     private int age;
-
 
     private String email;
 }
